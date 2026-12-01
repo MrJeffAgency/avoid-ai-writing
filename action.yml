@@ -1,6 +1,6 @@
 name: Avoid AI Writing Gate
 description: Fail CI when a prose file exceeds a deterministic finding-count threshold.
-author: avoid-ai-writing contributors
+author: MrJeffAgency
 inputs:
   glob:
     description: Git glob of files to scan.
