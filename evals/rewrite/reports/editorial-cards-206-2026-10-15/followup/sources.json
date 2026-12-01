@@ -1,26 +1,26 @@
 {
   "A": {
-    "local_source_commit": "d8a5bf7514af2065c2d28cc5411bc2ede6093618",
+    "local_source_commit": "9d47abf392140958d97be41f87891f4797bec1d3",
     "sources": {
       "SKILL.md": {
-        "sha256": "2f6dc40a0108dca18fb487033dd6c47b55eb7ca5c8a8a2d0cc3c9de3f54a95f7",
+        "sha256": "ae839b83148c21190081237568f0f77317ee329de666f36451deb0162e7de03a",
         "path": "source-snapshots/A-SKILL.md.txt"
       },
       "references/patterns.md": {
-        "sha256": "f0c48a48ff80fd341ee863d8e73fd5d671b976b90d188eb7450df3bb59e36b53",
+        "sha256": "4c4e844b0b28b9dd3fd1255e6f1a2eb3731f4db694ea3e0e589d16d31e7c731e",
         "path": "source-snapshots/A-references-patterns.md.txt"
       }
     }
   },
   "B": {
-    "local_source_commit": "01393aec28a301a6cf99d51166b4c0b6c70f00a3",
+    "local_source_commit": "9d47abf392140958d97be41f87891f4797bec1d3",
     "sources": {
       "SKILL.md": {
-        "sha256": "2f6dc40a0108dca18fb487033dd6c47b55eb7ca5c8a8a2d0cc3c9de3f54a95f7",
+        "sha256": "ae839b83148c21190081237568f0f77317ee329de666f36451deb0162e7de03a",
         "path": "source-snapshots/A-SKILL.md.txt"
       },
       "references/patterns.md": {
-        "sha256": "d5452a813006840b47273b0c1ddd4ca655733cbab4db9fbe19e803c03e77c499",
+        "sha256": "a880b30c66154e029def0e180c0b25d17987154c0a70d886be0c1af1cb553e80",
         "path": "source-snapshots/B-references-patterns.md.txt"
       }
     }

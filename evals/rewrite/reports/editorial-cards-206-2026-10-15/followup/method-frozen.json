@@ -2,8 +2,8 @@
   "version": 1,
   "purpose": "Known-risk repair plus independently authored development probes; not a rollout gate or held-out benchmark.",
   "conditions": {
-    "A": "d8a5bf7514af2065c2d28cc5411bc2ede6093618",
-    "B": "01393aec28a301a6cf99d51166b4c0b6c70f00a3"
+    "A": "9d47abf392140958d97be41f87891f4797bec1d3",
+    "B": "9d47abf392140958d97be41f87891f4797bec1d3"
   },
   "inputs_sha256": "84ccb60f097e1c5b6396b071939fdf7c37f12db5e4ffa9fad131f1aef77ec781",
   "expectations_sha256": "b407a60c8a9d0577feff009dea8157508b6f058707d9ee369c24618d6903ece0",
