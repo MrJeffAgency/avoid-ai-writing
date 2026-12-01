@@ -2,7 +2,7 @@
   "source": {
     "repository": "mrjeffagency/avoid-ai-writing",
     "baseRef": "main",
-    "baseCommit": "d8c235186ff764ac20a0464ca8b1a13993ea37e4",
+    "baseCommit": "9d47abf392140958d97be41f87891f4797bec1d3",
     "canonicalSkillVersion": "3.39.0"
   },
   "architecture": "skills-only",
